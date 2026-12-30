@@ -1,0 +1,9 @@
+{
+  "name": "finger-snap",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "node test/snap.mjs",
+    "start": "node serve.mjs"
+  },
+  "type": "module"
+}
